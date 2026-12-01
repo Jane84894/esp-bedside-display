@@ -190,7 +190,7 @@ font:
     glyphs: "体感风速：m/s%°C.0123456789"
     bpp: 4
     
-  - file: "gfonts://materialdesignicons-webfont"
+  - file: "https://raw.githubusercontent.com/Templarian/MaterialDesign-Webfont/v7.4.47/fonts/materialdesignicons-webfont.ttf"
     id: font_icon
     size: 26
     bpp: 4

@@ -1,5 +1,13 @@
 # ESP32 床头显示器 | ESP32 Bedside Display
 
+ESP32 + ST7735 床头显示器，显示 Home Assistant 的时间、天气与温湿度，并通过光敏传感器调节背光。
+
+[版本下载](https://github.com/Jane84894/esp-bedside-display/releases) · [自动构建](https://github.com/Jane84894/esp-bedside-display/actions)
+
+从 Releases 下载配置包，用示例创建自己的 `secrets.yaml`，根据下文检查设备引脚与 Home Assistant 实体。执行 `esphome compile bedside-display.yaml` 生成当前设备的固件。GitHub Actions 用占位配置验证编译，推送 `v*` 版本标签后发布 YAML 配置包。
+
+Releases provide the ESPHome YAML and a secrets template. Set your own values and compile locally.
+
 [中文](#中文) | [English](#english)
 
 ---
